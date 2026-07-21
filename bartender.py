@@ -231,7 +231,7 @@ class Bartender(MenuDelegate):
 		self.led.display()
 
 	def cycleLights(self):
-		t = threading.currentThread()
+		t = threading.current_thread()
 		head  = 0               # Index of first 'on' pixel
 		tail  = -10             # Index of last 'off' pixel
 		color = 0xFF0000        # 'On' color (starts red)
@@ -364,7 +364,3 @@ class Bartender(MenuDelegate):
 bartender = Bartender()
 bartender.buildMenu(drink_list, drink_options)
 bartender.run()
-
-
-
-
